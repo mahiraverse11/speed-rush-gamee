@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speed Rush - Car Racing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Start Screen -->
+    <div id="startScreen">
+        <h1>🏎️ SPEED RUSH</h1>
+        <p>Use ← and → arrow keys to move the car.</p>
+        <button id="startBtn">Start Game</button>
+    </div>
+
+    <!-- Game Container -->
+    <div id="gameContainer" class="hidden">
+
+        <!-- Score Display -->
+        <div id="score">
+            Score: 0
+        </div>
+
+        <!-- Road -->
+        <div id="road">
+
+            <!-- Player Car -->
+            <div id="playerCar">🚗</div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Game Over Screen -->
+    <div id="gameOver" class="hidden">
+        <h1>💥 Game Over</h1>
+        <h2 id="finalScore">
+            Score: 0
+        </h2>
+        <button id="restartBtn">
+            Play Again
+        </button>
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
